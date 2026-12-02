@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Credenciais OAuth do Google e tokens gerados
+credentials.json
+.credentials.json
+token.json
+.token.json
+
+# Pasta padrão de anexos baixados e textos extraídos
+downloads/
+extracted/
+compras_extraidas.json
