@@ -8,6 +8,7 @@ credentials.json
 .credentials.json
 token.json
 .token.json
+.gittoken
 
 # Pasta padrão de anexos baixados e textos extraídos
 downloads/
